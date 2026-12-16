@@ -1,0 +1,12 @@
+00:00 +0: loading C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/citas_bloc_test.dart
+00:00 +0: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/citas_bloc_test.dart: CitasBloc refleja creación y eliminación del repositorio
+00:00 +1: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/dto_test.dart: DTO de cita convierte fecha y conserva creadoEn al editar
+00:00 +2: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/dto_test.dart: DTO de medicamento respeta campos y no cambia creadoEn
+00:00 +3: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/resumen_tablero_test.dart: elige cita futura programada y medicamento activo más próximo
+00:00 +4: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/resumen_tablero_test.dart: sin registros válidos muestra ambos próximos vacíos
+00:00 +5: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/widget_test.dart: sin sesión se muestra acceso y se protegen rutas
+00:02 +6: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/widget_test.dart: registro local, acceso y salida
+00:03 +7: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/widget_test.dart: ruta desconocida muestra error público
+00:03 +8: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/widget_test.dart: flujo local permite crear, editar y eliminar ambos registros
+00:05 +9: C:/Users/joseq/OneDrive/Documentos/salud_digital_epl/test/widget_test.dart: acceso y formularios no desbordan con texto al 200 %
+00:06 +10: All tests passed!
