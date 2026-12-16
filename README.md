@@ -3,7 +3,7 @@
 Aplicación Flutter Android para organizar citas y horarios de medicamentos con una interfaz clara para personas adultas mayores. **Solo organiza registros:** no diagnostica, prescribe, modifica dosis ni reemplaza una indicación profesional. Usa únicamente datos ficticios de prueba.
 
 **Estudiante:** Jose Jose Quispe Davila · **Código:** 023101527i · **Grupo:** SIS048.  
-**Estado:** implementación de preparación del 16/12/2026. `flutter analyze` y `flutter test` se ejecutaron localmente; Android y Firebase real siguen pendientes de comprobar en laboratorio.
+**Estado:** implementación de preparación del 16/12/2026. `flutter analyze` y `flutter test` se ejecutaron localmente. El estudiante confirmó pruebas manuales en un emulador Android con Firebase: registro, acceso, citas, medicamentos, tablero y cierre de sesión.
 
 ## Funciones
 
@@ -41,7 +41,7 @@ Firestore usa `usuarios/{uid}/citas/{citaId}` y `usuarios/{uid}/medicamentos/{me
 
 ## Verificación y limitaciones
 
-En este equipo se ejecutaron `flutter pub get`, `flutter analyze` y `flutter test`. Hay 10 pruebas sin Firebase: BLoC de citas, DTO, cálculo de tablero, rutas/acceso, flujo local del CRUD completo y una comprobación de acceso y formularios de citas y medicamentos al 200 % de texto. Esa prueba detectó un desborde del selector de frecuencia; se corrigió y volvió a pasar. Las salidas finales se guardan en `docs/evidencias/`. `flutter doctor -v` indica que falta Android SDK; tampoco hay `google-services.json` ni emulador/dispositivo. Por ello no se ha ejecutado la app en Android ni probado Firebase Auth o Firestore real. Tampoco se ha comprobado TalkBack, contraste medido ni todas las pantallas al 200 % en un dispositivo. Estas comprobaciones deben hacerse en el laboratorio y documentarse antes de entregar.
+Se ejecutaron `flutter pub get`, `flutter analyze` y `flutter test`. Hay 10 pruebas automatizadas sin Firebase: BLoC de citas, DTO, cálculo de tablero, rutas/acceso, CRUD local y formularios al 200 % de texto. Esa prueba detectó un desborde del selector de frecuencia; se corrigió y volvió a pasar. Las salidas están en `docs/evidencias/`. Después de guardar la salida histórica de `flutter doctor -v`, se instaló Android SDK y se añadió `google-services.json` de forma local; ese archivo no se versiona. El estudiante confirmó que probó manualmente en un emulador Android con Firebase el registro, acceso, citas, medicamentos, tablero y cierre de sesión, y adjuntó capturas al PDF de evidencias. **Las capturas no identifican el emulador ni demuestran una conexión a Firebase**; falta evidencia directa de Auth/Firestore y persistencia. El AVD configurado actualmente se llama `Medium_Phone_API_37.0`, pero no se ha comprobado que fuera el usado en la demo. Esta revisión documental no repitió ese flujo. Siguen pendientes la prueba de reglas, TalkBack y la medición de contraste. Véase `docs/evidencias/estado_android_firebase_2026-12-16.md`.
 
 Fuera de alcance: notificaciones, IA dentro de la app, tomas/adherencia, iOS, backend propio y recomendaciones médicas.
 

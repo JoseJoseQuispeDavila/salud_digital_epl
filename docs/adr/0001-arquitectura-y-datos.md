@@ -1,6 +1,6 @@
 # ADR 0001 · BLoC con repositorios intercambiables
 
-**Fecha:** 16/12/2026 · **Estado:** aplicado en preparación; pendiente validar Firebase real.
+**Fecha:** 16/12/2026 · **Estado:** aplicado en preparación; el estudiante confirmó el flujo Android/Firebase, con reglas aún pendientes de prueba.
 
 ## Contexto
 
@@ -12,4 +12,4 @@ Las páginas envían eventos a `SesionBloc`, `CitasBloc` y `MedicamentosBloc`. L
 
 ## Consecuencias
 
-Se pueden probar el cálculo y el flujo local sin Firebase. El código de Firebase queda en la capa de datos. El modo en memoria no persiste entre ejecuciones; la persistencia real y las reglas necesitan probarse en el laboratorio. La UI no puede asumir que guardar en Firestore siempre funciona, por eso muestra errores y permite reintentar la carga.
+Se pueden probar el cálculo y el flujo local sin Firebase. El código de Firebase queda en la capa de datos. El modo en memoria no persiste entre ejecuciones. El estudiante confirmó el flujo manual en Android con Firebase; falta una prueba documentada de persistencia y reglas con dos usuarios. La UI muestra errores y permite reintentar la carga.

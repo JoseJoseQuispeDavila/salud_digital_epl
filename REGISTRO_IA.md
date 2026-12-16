@@ -22,8 +22,7 @@
 | 5 | 16/12, hora no registrada | Preparación · evidencias | ChatGPT (Codex, GPT-6) | Pregunté qué hacer después con las capturas | Sugerencia de preparar un Word y exportarlo a PDF; orden para completar documentos y ZIP | Revisé que en `docs/evidencias/` solo estaban las salidas de Flutter | Prepararé personalmente el Word y el PDF con capturas reales |
 | 6 | 16/12, 15:05 | Preparación · documentación | ChatGPT (Codex, GPT-6) | Pedí redactar el registro y la declaración de IA en un lenguaje natural | Edición de `REGISTRO_IA.md` y `DECLARACION_IA.md` | Revisar personalmente nombres, afirmaciones, fechas, pruebas y firma antes de entregar | Borrador sujeto a mi revisión |
 | 7 | 16/12, hora no registrada | Preparación · cierre de documentación | ChatGPT (Codex, GPT-6) | Pedí completar las partes personales del registro y la declaración | Redacción de respuestas de sustentación y registro de las pruebas que confirmé haber hecho en Android con Firebase | Confirmé en la conversación las funciones probadas y que no usé otra IA | Revisar el texto final y firmar personalmente |
-| 7 |  |  |  |  |  |  |  |
-| 8 |  |  |  |  |  |  |  |
+| 8 | 16/12, hora no registrada | Preparación · revisión de evidencia | ChatGPT (Codex, GPT-6) | Contrastar la afirmación del PDF sobre Android y Firebase con el README y corregir inconsistencias sin ejecutar la app | README y documentos de estado actualizados; nota de evidencia y límites | Lectura de archivos, comprobación de SDK, AVD y presencia local del JSON; sin repetir la prueba manual de Firebase | Aceptado con reserva: falta evidencia directa de Firebase y del emulador usado |
 | 9 |  |  |  |  |  |  |  |
 | 10 |  |  |  |  |  |  |  |
 | 11 |  |  |  |  |  |  |  |

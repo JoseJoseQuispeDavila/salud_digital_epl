@@ -5,7 +5,7 @@
 
 ## Objetivo y estado de partida
 
-Construir sobre el kit una app Android que permita acceso, citas, medicamentos y un tablero accesible. El kit original contenía rutas provisionales y tres pruebas de arranque. La carpeta de plantillas se revisó el 16/12/2026. Ya se instalaron Flutter 3.41.1 y Dart 3.11.0 y se implementaron funciones R1–R6 en preparación; `flutter analyze` está limpio y `flutter test` pasa 10 pruebas. En este equipo aún no hay `google-services.json`, Android SDK ni emulador/dispositivo Android disponible. El flujo real de Firebase sigue pendiente.
+Construir sobre el kit una app Android que permita acceso, citas, medicamentos y un tablero accesible. El kit original contenía rutas provisionales y tres pruebas de arranque. La carpeta de plantillas se revisó el 16/12/2026. Ya se instalaron Flutter 3.41.1, Dart 3.11.0 y posteriormente Android SDK; se implementaron funciones R1–R6 en preparación. `flutter analyze` está limpio y `flutter test` pasa 10 pruebas. `google-services.json` está disponible solo localmente. El estudiante confirmó pruebas manuales del flujo Android con Firebase; faltan pruebas de reglas con dos usuarios.
 
 ## Alcance y prioridad
 

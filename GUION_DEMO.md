@@ -4,7 +4,7 @@
 **Regla de oro:** muestra lo que funciona y explica **por qué** está construido
 así; no leas código línea por línea.
 
-**Adaptación actual:** sin `google-services.json` ni Android disponible el 16/12/2026. Si el docente entrega Firebase, ensayar ese flujo; si no, explicar claramente el modo local sin atribuirle persistencia en la nube.
+**Adaptación actual:** Android SDK y `google-services.json` quedaron disponibles después de la preparación inicial. El estudiante confirmó pruebas manuales en emulador Android con Firebase. En la demo, mostrar el flujo real y explicar por separado que las reglas con dos usuarios aún no tienen prueba documentada.
 
 ## 1. Antes de la demo (1 minuto)
 
@@ -24,7 +24,7 @@ así; no leas código línea por línea.
 | 0:45–1:10 | Abrir `/perfil` sin sesión o cerrar sesión. | «Sin sesión, las rutas protegidas no se muestran. El logout solo despacha el evento; `refreshListenable` reevalúa el redirect y vuelve al acceso.» |
 | 1:10–1:45 | Crear una cita; verla aparecer; editarla; eliminarla con confirmación. | «El BLoC escucha el stream del repositorio, Firestore o memoria según la configuración. La lista se actualiza sin recargar.» |
 | 1:45–2:10 | Crear/editar un medicamento y mostrar el tablero. | «El tablero calcula la próxima cita programada y el próximo medicamento activo; no guarda un documento propio.» |
-| 2:10–2:30 | Reglas de Firestore y `flutter test` en verde. | «Las reglas comparan el `uid` de la ruta con `request.auth.uid` y validan campos. Probé el flujo local; la prueba de reglas en Firebase queda pendiente hasta disponer del proyecto.» |
+| 2:10–2:30 | Reglas de Firestore y `flutter test` en verde. | «Las reglas comparan el `uid` de la ruta con `request.auth.uid` y validan campos. Probé el flujo en Android con Firebase; aún debo documentar el caso de dos usuarios.» |
 | 2:30–3:00 | Cierre. | «Usé ChatGPT (Codex) en la preparación y registré las correcciones detectadas por `analyze` y el test al 200 %. Explicaré las decisiones y las pruebas que hice durante la EPL.» |
 
 > Si algo falla durante la demo: no reinicies todo ni te disculpes en exceso.

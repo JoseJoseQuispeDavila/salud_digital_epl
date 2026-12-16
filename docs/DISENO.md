@@ -1,6 +1,6 @@
 # Diseño técnico · Salud Digital
 
-**Estado:** implementación de preparación del 16/12/2026; 10 pruebas locales verdes. Validación en Android y Firebase pendiente.
+**Estado:** implementación de preparación del 16/12/2026; 10 pruebas locales verdes. El estudiante confirmó el flujo en Android con Firebase; reglas con dos usuarios pendientes.
 
 ## Arquitectura
 
@@ -36,6 +36,6 @@ Con `SesionVerificando`, las rutas conocidas esperan en `/`. El logout emite `Ce
 
 ## Revisión crítica pendiente
 
-- Verificar el flujo en un emulador Android y el texto al 200 % en pantallas reales.
+- Conservar evidencia verificable del flujo en Android y completar la revisión al 200 % en todas las pantallas.
 - Probar reglas con dueño, usuario ajeno, documento inválido y cambio de `creadoEn`.
-- Confirmar que el proyecto Firebase del aula tiene Auth por correo y Firestore habilitados.
+- Confirmar y documentar el proyecto Firebase autorizado y los casos de reglas con dos usuarios.

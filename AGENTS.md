@@ -8,7 +8,7 @@
 | Proyecto | `salud_digital_epl` · «Salud Digital» · Android `pe.edu.uandina.salud_digital_epl` |
 | Curso | SIS048 · Unidad III · 2026-II · Grupo B · UAC · docente: Mtro. Ing. Yover Collantes Valer |
 | EPL | 17/12/2026, 16:00–17:30 · 90 min · individual · IA declarada · 20 pts / 30 % |
-| Estado | Preparación del 16/12/2026: acceso, rutas, CRUD y tablero implementados; `analyze` limpio y 10 tests verdes; Android y Firebase real pendientes |
+| Estado | Preparación del 16/12/2026: acceso, rutas, CRUD y tablero implementados; `analyze` limpio y 10 tests verdes; estudiante confirmó prueba manual en Android con Firebase; reglas aún sin prueba de dos usuarios |
 
 ## 0. Protocolo operativo para agentes
 
@@ -74,7 +74,7 @@ Flutter 3.41.1 · Dart 3.11.0 (`sdk: ^3.11.0`). `flutter_bloc ^9.1.1` (9.1.1), `
 
 **Implementado en preparación (16/12/2026):** arranque tolerante del kit; `Usuario`, repositorios Firebase/memoria, `SesionBloc`, `LoginPage` y `SplashPage`; router con `redirect` y `refreshListenable`; `ShellRoute`, `HomeShell` y `PerfilPage`; dominio, DTO, repositorios, BLoC y páginas de citas y medicamentos; `ResumenTablero` y `TableroPage`; reglas por propietario y validación; `PLAN`, `DISENO`, ADR, registro, declaración en borrador y 10 pruebas sin Firebase. Las rutas reales ya no usan placeholders. `flutter analyze` y `flutter test` pasaron en este equipo tras la implementación; ver `README.md`.
 
-**Pendiente de verificación o entrega:** `google-services.json` del docente; ejecución en Android, Firebase real y pruebas de reglas; TalkBack y revisión completa al 200 % en dispositivo; capturas, PDF, demo, segunda opinión real y firma del estudiante. El modo memoria es temporal y no persiste al reiniciar.
+**Estado de la verificación:** `google-services.json` está disponible solo localmente y Android SDK ya está instalado. El estudiante confirmó pruebas manuales en emulador Android con Firebase de registro, acceso, citas, medicamentos, tablero y cierre de sesión; las capturas están en su PDF de evidencias. Faltan una prueba de reglas con dos usuarios, TalkBack, medición de contraste y revisión completa al 200 % en dispositivo. El modo memoria es temporal y no persiste al reiniciar.
 
 ## 6. Modelo de datos y reglas esperadas
 
@@ -136,7 +136,7 @@ Feature-first: `lib/features/{auth,citas,medicamentos,tablero,perfil}/{domain,da
 ```bash
 flutter pub get
 flutter analyze                 # esperado: No issues found!
-flutter test                    # esperado: All tests passed! (3 smoke tests)
+flutter test                    # último resultado documentado: 10 pruebas verdes
 ./tool/verificar.sh             # pub get + analyze + test
 flutter run -d <id>             # requiere emulador/dispositivo Android
 firebase deploy --only firestore:rules,firestore:indexes
@@ -144,9 +144,9 @@ firebase emulators:start --only auth,firestore
 ```
 
 - Kit verificado el 15/12/2026 (Flutter 3.41.1 / Dart 3.11.0) con `analyze` + `test` sin `google-services.json`; evidencia en `VERIFICACION.md`.
-- SDK/emulador Android, APK, Firestore real y reglas **no** se verificaron en el entorno de generación: comprobar en laboratorio; no prometas APK verificado.
+- La salida histórica de `flutter doctor` en `docs/evidencias/` precede a la instalación posterior del Android SDK. El estudiante confirmó el flujo Android/Firebase; APK y reglas con dos usuarios no están documentados como verificados.
 - Sin Firebase: repositorios en memoria/fakes; no inicialices Firebase en tests. Google Services se aplica solo si existe `android/app/google-services.json`.
-- Con `firestore.rules` en deny-all, Firestore dará `permission-denied` (esperado hasta R3); `android/local.properties` es local y no se versiona.
+- Las reglas actuales validan propietario y campos; falta probarlas con dos usuarios. `android/local.properties` es local y no se versiona.
 
 ## 11. Definición de terminado (DoD)
 
